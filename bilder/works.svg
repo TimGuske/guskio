@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" font-family="system-ui,sans-serif" fill="#f3f5ff">
+  <title>Vom Wunsch zur Geräteausleihe</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2="1"><stop stop-color="#b5acff"/><stop offset=".54" stop-color="#645bc1"/><stop offset="1" stop-color="#323472"/></linearGradient>
+    <linearGradient id="surface" x2=".95" y2="1"><stop stop-color="#23263f"/><stop offset="1" stop-color="#0e162a"/></linearGradient>
+    <pattern id="grid" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="#f4f3ff" opacity=".29"/></pattern>
+    <filter id="shadow" x="-35%" y="-30%" width="180%" height="180%"><feDropShadow dy="10" stdDeviation="12" flood-color="#14123c" flood-opacity=".43"/></filter>
+    <g id="tool" fill="none" stroke="#cecaff" stroke-width="2.6" stroke-linejoin="round"><path d="M-9-6h18v13H-9zM-4-6v-4h8v4M-9-1h18M0-3v5"/></g>
+  </defs>
+  <rect width="600" height="400" fill="url(#sky)"/>
+  <rect width="600" height="400" fill="url(#grid)"/>
+  <g filter="url(#shadow)">
+    <path d="M51 36h396a18 18 0 0 1 18 18v48a18 18 0 0 1-18 18H104l-32 21v-21H51a18 18 0 0 1-18-18V54a18 18 0 0 1 18-18" fill="#f6f5ff"/>
+    <text x="58" y="71" font-size="22" font-weight="570" fill="#211e47">Welche Geräte sind verliehen</text>
+    <text x="58" y="99" font-size="22" font-weight="570" fill="#211e47">und wann kommen sie zurück?</text>
+  </g>
+  <path d="M486 74h24q14 0 14 14v41m-10-10 10 10 10-10" fill="none" stroke="#fdfaff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g filter="url(#shadow)">
+    <rect x="61" y="149" width="504" height="217" rx="18" fill="url(#surface)" stroke="#d4d7ff" stroke-opacity=".55"/>
+    <text x="88" y="192" font-size="25" font-weight="650">Geräteausleihe</text>
+    <g fill="#c6c1fc"><circle cx="504" cy="184" r="3.6"/><circle cx="518" cy="184" r="3.6"/><circle cx="532" cy="184" r="3.6"/></g>
+    <path d="M62 213h502M86 287h454" stroke="#a9b5fa" opacity=".23"/>
+    <g fill="#bcbaf9" fill-opacity=".14">
+      <rect x="86" y="230" width="40" height="40" rx="10"/><rect x="86" y="305" width="40" height="40" rx="10"/>
+    </g>
+    <use href="#tool" x="106" y="251"/><use href="#tool" x="106" y="326"/>
+    <g font-size="20" font-weight="570">
+      <text x="141" y="246">Kreuzlinienlaser</text><text x="141" y="321">Akkuschrauber</text>
+    </g>
+    <g font-size="16.5" fill="#b8bfd5"><text x="141" y="269">Rückgabe am 18.06.</text><text x="141" y="344">Standort Werkstatt</text></g>
+    <g font-weight="580" font-size="17" text-anchor="middle">
+      <rect x="404" y="231" width="136" height="38" rx="19" fill="#463742"/><text x="472" y="256" fill="#ffcf96">Verliehen</text>
+      <rect x="404" y="306" width="136" height="38" rx="19" fill="#16403c"/><text x="472" y="331" fill="#81f6d8">Verfügbar</text>
+    </g>
+  </g>
+</svg>
