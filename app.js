@@ -29,7 +29,11 @@ function setupWave(canvas) {
     if (!width || !height) return;
     ctx.clearRect(0, 0, width, height);
     const count = mobile.matches ? 47 : 85;
-    const phase = reduced.matches ? 0 : .085 * sin(2 * PI * elapsed / 24000) + pointer;
+    // Offset the two motions so the wave keeps flowing at the turning points.
+    const cycle = 2 * PI * elapsed / (mobile.matches ? 9000 : 12000);
+    const amplitude = mobile.matches ? .48 : .26;
+    const phase = reduced.matches ? 0 : amplitude * sin(cycle) + pointer;
+    const ripple = reduced.matches ? 0 : amplitude * .65 * cos(cycle);
     for (let j = 0; j <= count; j++) {
       const k = j / count;
       const bend = cos(k * 3.4 - .2);
@@ -39,7 +43,7 @@ function setupWave(canvas) {
         const u = i / samples;
         const t = u * 7.7 + k * 1.52 + phase;
         const x = u + .045 * sin(t * 1.9 + k * 2.7);
-        const y = .52 + envelope[i] * (sin(t - 2.8) * bend + .62 * cos(t * 1.46 + k * 1.75 - .6))
+        const y = .52 + envelope[i] * (sin(t - 2.8) * bend + .62 * cos(t * 1.46 + k * 1.75 - .6 + ripple))
           + .09 * sin(u * 6 + k * 2.7 + .35);
         ctx.lineTo(x * width, (.48 + (y - .53) * .76) * height);
       }
