@@ -129,13 +129,13 @@ body{min-height:100vh;display:flex;flex-direction:column}main{flex:1;min-width:0
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, .85fr);
   align-items: center;
-  gap: clamp(32px, 8vw, 110px);
-  padding-block: clamp(54px, 10vw, 130px);
+  gap: clamp(36px, 6vw, 76px) clamp(35px, 7vw, 85px);
+  padding-block: clamp(45px, 7vw, 86px);
 }
 
 .home-intro h1 {
-  max-width: 16ch;
-  font-size: clamp(2.15rem, 5vw, 4rem);
+  max-width: 17ch;
+  font-size: clamp(2.2rem, 4.65vw, 3.85rem);
   line-height: 1.08;
   letter-spacing: -.045em;
 }
@@ -340,7 +340,99 @@ body{min-height:100vh;display:flex;flex-direction:column}main{flex:1;min-width:0
   .home-content {
     grid-template-columns: minmax(0, 1fr);
     align-content: start;
-    gap: 23px;
-    padding-block: 34px 40px;
+    gap: 21px;
+    padding-block: 25px 40px;
+  }
+}
+
+.home-project {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #111b26;
+}
+
+.home-project-heading,
+.home-project-body {
+  padding: 15px 18px;
+}
+
+.home-project-label {
+  margin: 0 0 4px;
+  color: var(--mint);
+  font-size: .79rem;
+  font-weight: 650;
+}
+
+.home-project h2,
+.home-offers h2 {
+  font-size: clamp(1.25rem, 2.4vw, 1.65rem);
+}
+
+.home-project .home-project-visual {
+  min-height: 0;
+  height: auto;
+  gap: clamp(10px, 4vw, 22px);
+  padding: 14px 14px 29px;
+  border: 0;
+  border-block: 1px solid var(--line);
+}
+
+.home-project-visual .phone {
+  width: min(57%, 153px);
+  min-width: 0;
+  padding: 10px;
+}
+
+.home-project-visual .phone-top,
+.home-project-visual .phone-total {
+  margin-bottom: 7px;
+}
+
+.home-project-visual .phone-row {
+  margin-bottom: 5px;
+  padding: 5px;
+}
+
+.home-project-visual .receipt {
+  width: min(34%, 110px);
+  min-width: 0;
+}
+
+.home-project-body p {
+  margin: 0;
+  font-size: .93rem;
+}
+
+.home-project-body a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  margin-top: 5px;
+  color: var(--mint);
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.home-offers {
+  grid-column: 1 / -1;
+}
+
+.home-offers h2 {
+  margin-bottom: 12px;
+}
+
+@media (max-width: 730px) {
+  .home-intro h1 {
+    max-width: 21ch;
+    font-size: clamp(1.9rem, 7.6vw, 2.45rem);
+    text-wrap: balance;
+  }
+
+  .home-summary {
+    margin-top: 12px;
   }
 }
