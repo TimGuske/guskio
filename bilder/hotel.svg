@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="#f3f5ff" font-family="system-ui,sans-serif">
+  <defs>
+    <linearGradient id="sky" x2=".28" y2="1"><stop stop-color="#44588c"/><stop offset=".6" stop-color="#e89876"/><stop offset="1" stop-color="#ffd595"/></linearGradient>
+    <linearGradient id="phone" x2=".2" y2="1"><stop stop-color="#23364f"/><stop offset="1" stop-color="#0c141e"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-25%" width="160%" height="175%"><feDropShadow dy="12" dx="2" stdDeviation="14" flood-color="#141327" flood-opacity=".5"/></filter>
+    <pattern id="edge" width="14" height="7" patternUnits="userSpaceOnUse"><path d="M0 0h14L7 7Z" fill="#fffaf4"/></pattern>
+    <pattern id="lines" width="47" height="9" patternUnits="userSpaceOnUse"><path d="M2 0v9m15 0V0m4 0v9m4 0V0m15 0v9" stroke="#252934" stroke-width="2"/><path d="M10 0v9m22 0V0m4 0v9" stroke="#252934" stroke-width="4"/></pattern>
+  </defs>
+  <rect width="600" height="400" fill="url(#sky)"/>
+  <circle cx="470" cy="117" r="60" fill="#ffe1aa"/>
+  <path d="M0 176 95 92 161 153 240 110 348 220 438 159 481 173 600 88V400H0" fill="#85566a"/>
+  <path d="M0 106 54 150 178 215 302 187 379 245 488 203 600 141V400H0" fill="#533f63"/>
+  <path d="M0 179 143 270 329 297 489 240 600 212V400H0" fill="#292e4a"/>
+  <path d="M0 249 122 287 250 340 476 314 600 261V400H0" fill="#142137"/>
+  <g filter="url(#shadow)">
+    <g transform="translate(309 103) rotate(10 100 110)" fill="#232636" text-anchor="middle">
+      <rect width="210" height="224" fill="#fffaf4"/><rect y="224" width="210" height="7" fill="url(#edge)"/>
+      <text x="105" y="42" font-size="19" font-weight="720" letter-spacing="2">HOTELBAR</text>
+      <text x="105" y="70" font-size="16">Zimmer 208</text>
+      <path d="M23 90h164M23 137h164" stroke="#7d7774" stroke-dasharray="4 4"/>
+      <text x="23" y="120" text-anchor="start" font-size="17">Getränke</text>
+      <text x="187" y="120" text-anchor="end" font-size="17">18,00 €</text>
+      <rect x="27" y="161" width="156" height="32" fill="url(#lines)"/>
+    </g>
+    <g transform="translate(71 25) rotate(-5 120 175)">
+      <rect width="247" height="354" rx="35" fill="#070c18" stroke="#b3bfca" stroke-width="3"/>
+      <rect x="7" y="7" width="233" height="340" rx="29" fill="url(#phone)"/>
+      <rect x="88" y="14" width="72" height="14" rx="7" fill="#050910"/>
+      <text x="26" y="69" fill="#83ebd4" font-size="16" font-weight="680" letter-spacing="1.2">GUSKIO HOTEL</text>
+      <text x="26" y="107" fill="#cfdced" font-size="18">Ausgaben</text>
+      <text x="24" y="147" font-size="35" font-weight="640">110,00 €</text>
+      <path d="M26 166h194M26 206h194M26 246h194" stroke="#596477" opacity=".55"/>
+      <g font-size="17"><text x="26" y="192">Restaurant</text><text x="26" y="232">Hotelbar</text><text x="26" y="272">Spa</text>
+        <g text-anchor="end"><text x="219" y="192">62,00 €</text><text x="219" y="232">18,00 €</text><text x="219" y="272">30,00 €</text></g>
+      </g>
+      <rect x="26" y="291" width="194" height="39" rx="9" fill="#7ae6cc"/><text x="123" y="317" fill="#0b2a2a" font-size="17" font-weight="680" text-anchor="middle">Beleg erfassen</text>
+    </g>
+  </g>
+</svg>
