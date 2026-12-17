@@ -566,6 +566,18 @@ h3 {
 .project-copy :is(h2,h3) span { color: var(--mint); }
 .project-list a:hover :is(h2,h3) { color: var(--mint); }
 .caption { color: #a7b3be; font-size: .85rem; margin-top: 16px; }
+.selection .project-list { gap: clamp(24px, 3vw, 30px); }
+.selection .project-list a {
+  overflow: hidden;
+  border: 1px solid #344650;
+  border-radius: 16px;
+  background: var(--surface);
+}
+.selection .project-list a:is(:hover, :focus-visible) { border-color: var(--mint); }
+.selection .art { border-radius: 0; }
+.selection .project-copy {
+  padding: clamp(14px, 1.65vw, 20px) clamp(16px, 2.2vw, 26px) clamp(20px, 2.4vw, 28px);
+}
 .selection .caption { margin-top: 26px; }
 .catalogue { gap: 42px 24px; }
 @media (min-width: 981px) {
@@ -665,7 +677,7 @@ h3 {
   html { scroll-behavior: smooth; }
   .art img { transition: transform .45s ease; }
   @supports (animation-timeline: view()) {
-    .selection .art, .scenario li {
+    .selection .project-list > li, .scenario li {
       animation: enter linear both;
       animation-timeline: view();
       animation-range: entry 0% entry 75%;
