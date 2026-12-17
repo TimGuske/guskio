@@ -451,17 +451,14 @@ h3 {
   display: grid;
   grid-template-columns: 55% 45%;
   align-items: center;
-  padding-block: clamp(45px,5.7vw,80px);
+  padding-block: clamp(54px,6.7vw,87px);
   isolation: isolate;
 }
 .hero::before {
   content: "";
   position: absolute;
   inset: 0 calc(50% - 50vw);
-  background: radial-gradient(ellipse at 70% 50%, #14324466, transparent 60%),
-    linear-gradient(#799db009 1px, transparent 1px),
-    linear-gradient(90deg, #799db009 1px, transparent 1px);
-  background-size: auto, 64px 64px, 64px 64px;
+  background: radial-gradient(ellipse at 75% 46%, #103a446e, transparent 46%);
   z-index: -2;
 }
 .hero h1 {
@@ -473,15 +470,16 @@ h3 {
 }
 .hero h1 span { display: block; }
 .hero em { font-style: normal; color: var(--mint); }
-.hero-art {
+.hero-wave {
+  display: block;
   position: absolute;
-  right: 0;
-  width: 49%;
-  height: auto;
+  width: 78%;
+  height: 96%;
+  right: -17%;
+  top: 1%;
   z-index: -1;
-  mask-image: linear-gradient(transparent, black 10%, black 84%, transparent 100%),
-              linear-gradient(90deg, transparent, black 10%, black 89%, transparent);
-  mask-composite: intersect;
+  pointer-events: none;
+  mask-image: linear-gradient(90deg, transparent 17%, black 34%, black 79%, transparent);
 }
 .home-summary {
   max-width: 46ch;
@@ -703,7 +701,14 @@ h3 {
   .hero { display: flex; flex-direction: column; padding-block: 38px 0; }
   .hero-copy { width: 100%; }
   .hero h1 { font-size: clamp(2.1rem,11.8vw,4.35rem); margin-block: 16px; }
-  .hero-art { position: relative; width: min(81%, 340px); margin-block: 12px 0; }
+  .hero-wave {
+    position: relative;
+    width: 141%;
+    height: clamp(114px,33vw,178px);
+    inset: auto;
+    margin: 4px 0 2px;
+    mask-image: linear-gradient(90deg, transparent, black 22%, black 78%, transparent);
+  }
   .home-links { margin-top: 22px; }
   .home-summary { font-size: 1.04rem; text-wrap: pretty; }
   .service-bar .wrap { display: grid; grid-template-columns: repeat(2,1fr); gap: 0 8px; }
