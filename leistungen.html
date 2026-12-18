@@ -1,5 +1,18 @@
 <!doctype html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Leistungen | GUSKIO</title><meta name="description" content="Beratung, individuelle Softwareentwicklung und ganzheitliche Digitalisierung."><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0b1018"><link rel="icon" href="guskio-mark.png"><link rel="stylesheet" href="style.css?v=c065402c1fe3"></head><body class="subpage"><a class="skip" href="#main">Zum Inhalt</a><header class="header"><div class="wrap nav"><a href="./" class="brand" aria-label="GUSKIO Startseite"><img src="guskio-mark.png" alt=""><span>GUSK<span class="mint">IO</span><small>Engineering the Future</small></span></a><nav class="desktop-nav" aria-label="Hauptnavigation">
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Leistungen | GUSKIO</title><meta name="description" content="Beratung, individuelle Softwareentwicklung und ganzheitliche Digitalisierung."><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0b1018"><link rel="icon" href="guskio-mark.png"><link rel="stylesheet" href="style.css?v=c065402c1fe3"><style>
+.services-page .service-grid{gap:16px}
+.services-page .offer-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.services-page .service{padding:clamp(18px,2.5vw,28px);background:var(--surface);border:1px solid var(--line);border-radius:10px}
+.services-page .offer-grid .service{border-top:3px solid var(--mint)}
+.services-page .service h2,.services-page .service h3{color:var(--mint);margin:0 0 12px;line-height:1.3}
+.services-page .service h2{font-size:clamp(1.15rem,2vw,1.45rem)}
+.services-page .service h3{font-size:1.12rem}
+.services-page .principles-heading{margin-top:clamp(44px,7vw,80px);padding-top:28px;border-top:1px solid var(--line);margin-bottom:24px}
+.services-page .principles-heading h2{font-size:clamp(1.65rem,3vw,2.3rem)}
+.services-page .principles-grid .service{background:transparent;border-left:3px solid var(--mint)}
+@media(max-width:850px){.services-page .offer-grid{grid-template-columns:1fr}}
+@media(max-width:730px){.services-page .principles-grid{grid-template-columns:1fr}}
+</style></head><body class="subpage"><a class="skip" href="#main">Zum Inhalt</a><header class="header"><div class="wrap nav"><a href="./" class="brand" aria-label="GUSKIO Startseite"><img src="guskio-mark.png" alt=""><span>GUSK<span class="mint">IO</span><small>Engineering the Future</small></span></a><nav class="desktop-nav" aria-label="Hauptnavigation">
       <a href="./">Startseite</a>
       <a href="leistungen.html" aria-current="page">Leistungen</a>
       <a href="projekte.html">Projekte</a>
@@ -15,19 +28,19 @@
       <a href="profil.html">Profil</a>
       <a href="kontakt.html">Kontakt</a>
       </nav>
-    </details></div></header><main id="main" class="section wrap" tabindex="-1">
+    </details></div></header><main id="main" class="section wrap services-page" tabindex="-1">
   <div class="page-intro">
     <h1>Leistungen</h1>
     <p>GUSKIO verbindet fachliche Beratung, individuelle Softwareentwicklung und ganzheitliche Digitalisierung.</p>
   </div>
 
-  <div class="service-grid">
+  <div class="service-grid offer-grid">
     <section class="service" id="beratung"><h2>Beratung &amp; Prozessanalyse</h2><p>Analyse bestehender Arbeitsabläufe, Identifikation von Schwachstellen und Entwicklung fachlicher und technischer Lösungskonzepte.</p></section>
     <section class="service" id="software"><span id="web"></span><h2>Individuelle Softwareentwicklung</h2><p>Maßgeschneiderte Anwendungen, Automatisierungen, Schnittstellen und Werkzeuge zur gezielten Ergänzung bestehender Systemlandschaften.</p></section>
     <section class="service" id="digitalisierung"><span id="daten"></span><h2>Ganzheitliche Digitalisierung</h2><p>Durchgängige Neugestaltung und Digitalisierung von Geschäftsprozessen über Abteilungs- und Systemgrenzen hinweg.</p></section>
   </div>
-  <div class="page-intro"><h2>Entwicklungsphilosophie</h2></div>
-  <div class="service-grid">
+  <div class="page-intro principles-heading"><h2>Entwicklungsphilosophie</h2></div>
+  <div class="service-grid principles-grid">
     <section class="service"><h3>Einfachheit in der Anwendung</h3><p>Komplexe fachliche Zusammenhänge erfordern keine komplexen Benutzeroberflächen.</p></section>
     <section class="service"><h3>Fachlichkeit vor Technologie</h3><p>Die Problemstellung bestimmt die technische Lösung – nicht umgekehrt.</p></section>
     <section class="service" id="ki"><h3>Gezielte Automatisierung</h3><p>Automatisierung dort, wo sie sinnvoll ist. Menschliche Kontrolle dort, wo sie erforderlich ist.</p></section>
