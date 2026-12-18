@@ -21,6 +21,7 @@
       <text x="23" y="120" text-anchor="start" font-size="17">Getränke</text>
       <text x="187" y="120" text-anchor="end" font-size="17">18,00 €</text>
       <rect x="27" y="161" width="156" height="32" fill="url(#lines)"/>
+      <path class="scan" d="M12 14H198" stroke="#068874" stroke-linecap="round" stroke-width="4" opacity="0"/>
     </g>
     <g transform="translate(71 25) rotate(-5 120 175)">
       <rect width="247" height="354" rx="35" fill="#070c18" stroke="#b3bfca" stroke-width="3"/>
@@ -28,10 +29,11 @@
       <rect x="88" y="14" width="72" height="14" rx="7" fill="#050910"/>
       <text x="26" y="69" fill="#83ebd4" font-size="16" font-weight="680" letter-spacing="1.2">GUSKIO HOTEL</text>
       <text x="26" y="107" fill="#cfdced" font-size="18">Ausgaben</text>
-      <text x="24" y="147" font-size="35" font-weight="640">110,00 €</text>
+      <text class="total" x="24" y="147" font-size="35" font-weight="640">110,00 €</text>
+      <rect class="booking" x="17" y="210" width="212" height="32" rx="6" fill="#6fe8ce" opacity="0"/>
       <path d="M26 166h194M26 206h194M26 246h194" stroke="#596477" opacity=".55"/>
-      <g font-size="17"><text x="26" y="192">Restaurant</text><text x="26" y="232">Hotelbar</text><text x="26" y="272">Spa</text>
-        <g text-anchor="end"><text x="219" y="192">62,00 €</text><text x="219" y="232">18,00 €</text><text x="219" y="272">30,00 €</text></g>
+      <g font-size="17"><text x="26" y="192">Restaurant</text><text class="entry" x="26" y="232">Hotelbar</text><text x="26" y="272">Spa</text>
+        <g text-anchor="end"><text x="219" y="192">62,00 €</text><text class="entry" x="219" y="232">18,00 €</text><text x="219" y="272">30,00 €</text></g>
       </g>
       <rect x="26" y="291" width="194" height="39" rx="9" fill="#7ae6cc"/><text x="123" y="317" fill="#0b2a2a" font-size="17" font-weight="680" text-anchor="middle">Beleg erfassen</text>
     </g>

@@ -10,11 +10,11 @@
   <rect width="600" height="400" fill="url(#sky)"/>
   <rect width="600" height="400" fill="url(#grid)"/>
   <g filter="url(#shadow)">
-    <path d="M51 36h396a18 18 0 0 1 18 18v48a18 18 0 0 1-18 18H104l-32 21v-21H51a18 18 0 0 1-18-18V54a18 18 0 0 1 18-18" fill="#f6f5ff"/>
+    <path class="request" d="M51 36h396a18 18 0 0 1 18 18v48a18 18 0 0 1-18 18H104l-32 21v-21H51a18 18 0 0 1-18-18V54a18 18 0 0 1 18-18" fill="#f6f5ff"/>
     <text x="58" y="71" font-size="22" font-weight="570" fill="#211e47">Welche Geräte sind verliehen</text>
     <text x="58" y="99" font-size="22" font-weight="570" fill="#211e47">und wann kommen sie zurück?</text>
   </g>
-  <path d="M486 74h24q14 0 14 14v41m-10-10 10 10 10-10" fill="none" stroke="#fdfaff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="arrow" d="M486 74h24q14 0 14 14v41m-10-10 10 10 10-10" fill="none" stroke="#fdfaff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   <g filter="url(#shadow)">
     <rect x="61" y="149" width="504" height="217" rx="18" fill="url(#surface)" stroke="#d4d7ff" stroke-opacity=".55"/>
     <text x="88" y="192" font-size="25" font-weight="650">Geräteausleihe</text>
@@ -29,8 +29,8 @@
     </g>
     <g font-size="16.5" fill="#b8bfd5"><text x="141" y="269">Rückgabe am 18.06.</text><text x="141" y="344">Standort Werkstatt</text></g>
     <g font-weight="580" font-size="17" text-anchor="middle">
-      <rect x="404" y="231" width="136" height="38" rx="19" fill="#463742"/><text x="472" y="256" fill="#ffcf96">Verliehen</text>
-      <rect x="404" y="306" width="136" height="38" rx="19" fill="#16403c"/><text x="472" y="331" fill="#81f6d8">Verfügbar</text>
+      <rect class="badge" x="404" y="231" width="136" height="38" rx="19" fill="#463742"/><text class="state" x="472" y="256" fill="#ffcf96">Verliehen</text>
+      <rect class="badge" x="404" y="306" width="136" height="38" rx="19" fill="#16403c"/><text class="state" x="472" y="331" fill="#81f6d8">Verfügbar</text>
     </g>
   </g>
 </svg>

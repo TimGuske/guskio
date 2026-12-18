@@ -12,13 +12,14 @@
     <rect x="275" y="41" width="297" height="318" rx="21" fill="url(#glass)" stroke="#efffff" stroke-opacity=".5"/>
     <text x="303" y="90" font-size="25" font-weight="640">Einkaufsliste</text>
     <path d="M302 112h244M302 155h244M302 198h244M302 241h244" stroke="#a9c2c2" opacity=".21"/>
-    <use href="#check" x="314" y="134"/><use href="#check" x="314" y="177"/><use href="#check" x="314" y="220"/>
+    <g fill="none" stroke="#718888" stroke-width="2"><rect x="304" y="124" width="20" height="20" rx="6"/><rect x="304" y="167" width="20" height="20" rx="6"/><rect x="304" y="210" width="20" height="20" rx="6"/></g>
+    <use class="ingredient" href="#check" x="314" y="134"/><use class="ingredient" href="#check" x="314" y="177"/><use class="ingredient" href="#check" x="314" y="220"/>
     <rect x="304" y="253" width="20" height="20" rx="6" fill="none" stroke="#718888" stroke-width="2"/>
     <g font-size="19">
       <text x="339" y="141">Rigatoni</text><text x="339" y="184">Tomaten</text><text x="339" y="227">Parmesan</text><text x="339" y="270">Basilikum</text>
       <g text-anchor="end" fill="#cedad6"><text x="545" y="141">250 g</text><text x="545" y="184">300 g</text><text x="545" y="227">40 g</text><text x="545" y="270">1 Bund</text></g>
     </g>
-    <rect x="302" y="294" width="244" height="43" rx="9" fill="#79ebc8"/>
+    <rect class="transfer" x="302" y="294" width="244" height="43" rx="9" fill="#79ebc8"/>
     <text x="424" y="322" font-size="18" font-weight="650" fill="#15332e" text-anchor="middle">3 Zutaten übernehmen</text>
   </g>
 </svg>

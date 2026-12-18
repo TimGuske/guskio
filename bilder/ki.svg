@@ -24,15 +24,15 @@
     <text x="68" y="143" font-size="19" fill="#becfe0">API-Anfragen</text>
     <text x="66" y="187" font-size="39" font-weight="620">1.284</text>
     <path d="M70 213H311M70 253H311M70 293H311" stroke="#93d2e7" stroke-opacity=".25" stroke-dasharray="4 5"/>
-    <path d="M70 275 89 260 107 264 130 235 146 245 161 243 176 257 191 235 214 219 234 230 251 222 266 199 287 211 309 182V294H70Z" fill="url(#fill)"/>
-    <path d="M70 275 89 260 107 264 130 235 146 245 161 243 176 257 191 235 214 219 234 230 251 222 266 199 287 211 309 182" stroke="url(#line)" fill="none" stroke-width="4" stroke-linejoin="round"/>
-    <circle cx="309" cy="182" r="10" fill="#60ffdc" opacity=".2"/><circle cx="309" cy="182" r="5" fill="#76ffda"/>
+    <path class="chart" d="M70 275 89 260 107 264 130 235 146 245 161 243 176 257 191 235 214 219 234 230 251 222 266 199 287 211 309 182V294H70Z" fill="url(#fill)"/>
+    <path class="chart" d="M70 275 89 260 107 264 130 235 146 245 161 243 176 257 191 235 214 219 234 230 251 222 266 199 287 211 309 182" stroke="url(#line)" fill="none" stroke-width="4" stroke-linejoin="round"/>
+    <circle class="last" cx="309" cy="182" r="10" fill="#60ffdc" opacity=".2"/><circle class="last" cx="309" cy="182" r="5" fill="#76ffda"/>
     <g font-size="16" fill="#adbdcf"><text x="67" y="323">01. Dez.</text><text x="312" y="323" text-anchor="end">31. Dez.</text></g>
     <rect x="342" y="120" width="195" height="214" rx="13" fill="#fbffff" fill-opacity=".045" stroke="#a3d8fb" stroke-opacity=".2"/>
     <text x="440" y="155" text-anchor="middle" font-size="19">Monatsbudget</text>
     <g fill="none" stroke-width="13">
       <circle cx="440" cy="240" r="61" stroke="#34445a"/>
-      <circle cx="440" cy="240" r="61" stroke="url(#line)" stroke-linecap="round" stroke-dasharray="245.3 390" transform="rotate(-90 440 240)"/>
+      <circle class="budget" cx="440" cy="240" r="61" stroke="url(#line)" stroke-linecap="round" stroke-dasharray="245.3 390" transform="rotate(-90 440 240)"/>
     </g>
     <text x="440" y="250" text-anchor="middle" font-size="30" font-weight="640">64 %</text>
   </g>

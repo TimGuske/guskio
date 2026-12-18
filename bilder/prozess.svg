@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="#ecf7fb" font-family="system-ui,sans-serif">
+  <title>Vom Angebot zur bestätigten Floristik für eine Hochzeit</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2="1"><stop stop-color="#327b82"/><stop offset=".54" stop-color="#126162"/><stop offset="1" stop-color="#173348"/></linearGradient>
+    <linearGradient id="panel" x2=".8" y2="1"><stop stop-color="#142d36"/><stop offset="1" stop-color="#0b1626"/></linearGradient>
+    <pattern id="grid" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.15" fill="#dbffff" opacity=".28"/></pattern>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="170%"><feDropShadow dy="12" stdDeviation="13" flood-color="#001823" flood-opacity=".5"/></filter>
+    <g id="tick" fill="none" stroke="#092e2e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="m-9 0 6 6 12-13"/></g>
+  </defs>
+  <rect width="600" height="400" fill="url(#sky)"/>
+  <rect width="600" height="400" fill="url(#grid)"/>
+  <g filter="url(#shadow)">
+    <rect x="35" y="39" width="530" height="322" rx="20" fill="url(#panel)" stroke="#d4ffff" stroke-opacity=".46"/>
+    <text x="66" y="92" font-size="29" font-weight="650">Hochzeit</text>
+    <text x="532" y="90" font-size="19" text-anchor="end" fill="#c6d9e3">18. Juni · 64 Gäste</text>
+    <path d="M36 119H564" stroke="#bbe2eb" opacity=".22"/>
+    <path d="M133 185H467" stroke="#35515d" stroke-width="3"/>
+    <path class="route" d="M133 185H467" stroke="#79edce" stroke-width="3"/>
+    <g fill="#79edce">
+      <g class="step"><circle cx="133" cy="185" r="24"/><use href="#tick" x="133" y="185"/></g>
+      <g class="step"><circle cx="300" cy="185" r="24"/><use href="#tick" x="300" y="185"/></g>
+      <g class="step"><circle cx="467" cy="185" r="24"/><use href="#tick" x="467" y="185"/></g>
+    </g>
+    <g text-anchor="middle" font-size="19" font-weight="550">
+      <text x="133" y="244">Anfrage</text><text x="300" y="244">Angebot</text><text x="467" y="244">Floristik</text>
+    </g>
+    <g class="receipt">
+      <rect x="64" y="275" width="472" height="59" rx="12" fill="#143a3d" stroke="#2b5b58"/>
+      <g transform="translate(98 305)" stroke="#87f3d9" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-14-10h28v20h-28zM-13-9 0 1 13-9"/>
+      </g>
+      <text x="127" y="312" font-size="19" fill="#9cf4de" font-weight="570">Blütenwerk hat den Auftrag bestätigt</text>
+    </g>
+  </g>
+</svg>
