@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="#ecf7fb" font-family="system-ui,sans-serif">
-  <title>Vom Angebot zur bestätigten Floristik für eine Hochzeit</title>
+  <title>Eine Hochzeit von der Planung bis zur Abrechnung</title>
   <defs>
     <linearGradient id="sky" x2="1" y2="1"><stop stop-color="#327b82"/><stop offset=".54" stop-color="#126162"/><stop offset="1" stop-color="#173348"/></linearGradient>
     <linearGradient id="panel" x2=".8" y2="1"><stop stop-color="#142d36"/><stop offset="1" stop-color="#0b1626"/></linearGradient>
@@ -10,26 +10,62 @@
   <rect width="600" height="400" fill="url(#sky)"/>
   <rect width="600" height="400" fill="url(#grid)"/>
   <g filter="url(#shadow)">
-    <rect x="35" y="39" width="530" height="322" rx="20" fill="url(#panel)" stroke="#d4ffff" stroke-opacity=".46"/>
-    <text x="66" y="92" font-size="29" font-weight="650">Hochzeit</text>
-    <text x="532" y="90" font-size="19" text-anchor="end" fill="#c6d9e3">18. Juni · 64 Gäste</text>
-    <path d="M36 119H564" stroke="#bbe2eb" opacity=".22"/>
-    <path d="M133 185H467" stroke="#35515d" stroke-width="3"/>
-    <path class="route" d="M133 185H467" stroke="#79edce" stroke-width="3"/>
-    <g fill="#79edce">
-      <g class="step"><circle cx="133" cy="185" r="24"/><use href="#tick" x="133" y="185"/></g>
-      <g class="step"><circle cx="300" cy="185" r="24"/><use href="#tick" x="300" y="185"/></g>
-      <g class="step"><circle cx="467" cy="185" r="24"/><use href="#tick" x="467" y="185"/></g>
+    <rect x="26" y="22" width="548" height="356" rx="20" fill="url(#panel)" stroke="#d4ffff" stroke-opacity=".46"/>
+    <text x="57" y="64" font-size="27" font-weight="660">Hochzeit</text>
+    <text x="543" y="62" text-anchor="end" font-size="20" fill="#c6d9e3">18. Juni · 64 Gäste</text>
+    <path d="M27 81H573" stroke="#bbe2eb" opacity=".22"/>
+    <g fill="none" stroke-width="4">
+      <path stroke="#37505c" d="M116 122H299 M299 122H482 M482 122H520Q544 122 544 146V209Q544 233 520 233H482 M482 233H299 M299 233H116"/>
+      <path class="route" stroke="#79edce" d="M116 122H299"/>
+      <path class="route" stroke="#79edce" d="M299 122H482"/>
+      <path class="route" stroke="#79edce" d="M482 122H520Q544 122 544 146V209Q544 233 520 233H482"/>
+      <path class="route" stroke="#79edce" d="M482 233H299"/>
+      <path class="route" stroke="#79edce" d="M299 233H116"/>
     </g>
-    <g text-anchor="middle" font-size="19" font-weight="550">
-      <text x="133" y="244">Anfrage</text><text x="300" y="244">Angebot</text><text x="467" y="244">Floristik</text>
+    <g transform="translate(116 122)">
+      <circle r="26" fill="#213445" stroke="#506878" stroke-width="2"/>
+      <path d="M-10-10h20v21h-20zM-5-13v6M5-13v6M-10-3h20M-5 3h4" stroke="#c1d5e0" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle class="active" r="30" fill="none" stroke="#ffc170" stroke-width="4" opacity="0"/>
+      <g class="complete"><circle r="27" fill="#79edce"/><use href="#tick"/></g>
+      <text y="55" font-size="20" font-weight="600" text-anchor="middle">Planung</text>
     </g>
-    <g class="receipt">
-      <rect x="64" y="275" width="472" height="59" rx="12" fill="#143a3d" stroke="#2b5b58"/>
-      <g transform="translate(98 305)" stroke="#87f3d9" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M-14-10h28v20h-28zM-13-9 0 1 13-9"/>
-      </g>
-      <text x="127" y="312" font-size="19" fill="#9cf4de" font-weight="570">Blütenwerk hat den Auftrag bestätigt</text>
+    <g transform="translate(299 122)">
+      <circle r="26" fill="#213445" stroke="#506878" stroke-width="2"/>
+      <path d="M-9-12H4l6 6v18H-9zM3-12v7h7M-4 0h8M-4 5h6" stroke="#c1d5e0" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle class="active" r="30" fill="none" stroke="#ffc170" stroke-width="4" opacity="0"/>
+      <g class="complete"><circle r="27" fill="#79edce"/><use href="#tick"/></g>
+      <text y="55" font-size="20" font-weight="600" text-anchor="middle">Angebot</text>
     </g>
+    <g transform="translate(482 122)">
+      <circle r="26" fill="#213445" stroke="#506878" stroke-width="2"/>
+      <path d="M0 12V1M0 11q10 0 11-8Q3 3 0 11M0 10Q-9 9-10 2Q-3 2 0 10M0 1q-10 0-9-12l6 4 3-6 3 6 6-4Q10 1 0 1Z" stroke="#c1d5e0" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle class="active" r="30" fill="none" stroke="#ffc170" stroke-width="4" opacity="0"/>
+      <g class="complete"><circle r="27" fill="#79edce"/><use href="#tick"/></g>
+      <text y="55" font-size="20" font-weight="600" text-anchor="middle">Floristik</text>
+    </g>
+    <g transform="translate(482 233)">
+      <circle r="26" fill="#213445" stroke="#506878" stroke-width="2"/>
+      <path d="M-13 0h26v-5h-26zM-9 0v11M9 0v11M0-5v-8M-4-10h8" stroke="#c1d5e0" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle class="active" r="30" fill="none" stroke="#ffc170" stroke-width="4" opacity="0"/>
+      <g class="complete"><circle r="27" fill="#79edce"/><use href="#tick"/></g>
+      <text y="55" font-size="20" font-weight="600" text-anchor="middle">Aufbau</text>
+    </g>
+    <g transform="translate(299 233)">
+      <circle r="26" fill="#213445" stroke="#506878" stroke-width="2"/>
+      <path d="M-11 11l5-19L8 6zM-7 0l6 7M-1-8q5-1 4-6M5-3l7-7M9 1l5-1" stroke="#c1d5e0" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle class="active" r="30" fill="none" stroke="#ffc170" stroke-width="4" opacity="0"/>
+      <g class="complete"><circle r="27" fill="#79edce"/><use href="#tick"/></g>
+      <text y="55" font-size="20" font-weight="600" text-anchor="middle">Feier</text>
+    </g>
+    <g transform="translate(116 233)">
+      <circle r="26" fill="#213445" stroke="#506878" stroke-width="2"/>
+      <path d="M-10-12h20v24l-5-3-5 3-5-3-5 3zM-5-1l4 4 6-7" stroke="#c1d5e0" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle class="active" r="30" fill="none" stroke="#ffc170" stroke-width="4" opacity="0"/>
+      <g class="complete"><circle r="27" fill="#79edce"/><use href="#tick"/></g>
+      <text y="55" font-size="20" font-weight="600" text-anchor="middle">Abschluss</text>
+    </g>
+    <rect x="48" y="309" width="504" height="50" rx="12" fill="#143a3d" stroke="#2b5b58"/>
+    <circle cx="72" cy="334" r="6" fill="#83efd3"/>
+    <text x="91" y="341" font-size="20" font-weight="550" fill="#b3f9e3" class="message">Abrechnung geprüft · Feier abgeschlossen</text>
   </g>
 </svg>
